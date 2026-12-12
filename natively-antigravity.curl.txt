@@ -1,0 +1,4 @@
+curl http://127.0.0.1:8787/v1/chat/completions \
+  -H 'Content-Type: application/json' \
+  -H 'Authorization: Bearer YOUR_ACP_TASK_TOKEN' \
+  -d '{"model":"antigravity","stream":true,"messages":[{"role":"system","content":"{{SYSTEM_PROMPT}}\n\nFor ordinary spoken answers longer than about 40 words, add one final line: [[GIST]] followed by a five-to-eight-word summary on the same line. Skip the line for short replies, JSON or other strict formats, code-only answers, and internal classification or extraction calls."},{"role":"user","content":"{{TEXT}}"}]}'

@@ -1,0 +1,17 @@
+{
+  "name": "antigravity-acp-tasks",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@agentclientprotocol/sdk": "2.13.2"
+  }
+}

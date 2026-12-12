@@ -1,0 +1,17 @@
+node_modules/
+.DS_Store
+
+# Local credentials and provider configuration
+.env
+.env.*
+.npmrc
+.netrc
+*.key
+*.pem
+*.p12
+*.pfx
+*.local.curl.txt
+
+# Local diagnostics can contain prompts and answers
+*.log
+*.jsonl
